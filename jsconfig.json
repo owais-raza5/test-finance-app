@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/components/*": ["app/components/*"],
+      "@/utils/*": ["app/utils/*"],
+      "@/theme": ["theme"],
+      "@/public/*": ["public/*"],
+      "@/firebase": ["firebase"]
+    }
+  }
+}
