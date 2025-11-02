@@ -1337,10 +1337,10 @@ concat-map@0.0.1:
   resolved "https://registry.npmjs.org/concat-map/-/concat-map-0.0.1.tgz"
   integrity sha512-/Srv4dswyQNBfohGpz9o6Yb3Gz3SrUDqBH5rTuhGR7ahtlbYKnVxw2bCFMRljaA7EXHaXZ8wsHdodFvbkhKmqg==
 
-cookie@^0.5.0:
-  version "0.5.0"
-  resolved "https://registry.npmjs.org/cookie/-/cookie-0.5.0.tgz"
-  integrity sha512-YZ3GUyn/o8gfKJlnlX7g7xq4gyO6OSuhGPKaaGssGB2qgDUS0gPgtTvoyZLTt9Ab6dC4hfc9dV5arkvc/OCmrw==
+cookie@^0.7.0:
+  version "0.7.2"
+  resolved "https://registry.npmjs.org/cookie/-/cookie-0.7.2.tgz"
+  integrity sha512-yki5XnKuf750l50uGTllt6kKILY4nQ1eNIQatoXEByZ5dWgnKqbnqmTrBE5B4N7lrMJKQ2ytWMiTO2o0v6Ew/w==
 
 copy-to-clipboard@^3.3.3:
   version "3.3.3"
@@ -2386,7 +2386,7 @@ iterator.prototype@^1.1.4:
     has-symbols "^1.1.0"
     set-function-name "^2.0.2"
 
-jose@^5.2.3:
+jose@^5.6.3:
   version "5.7.0"
   resolved "https://registry.npmjs.org/jose/-/jose-5.7.0.tgz"
   integrity sha512-3P9qfTYDVnNn642LCAqIKbTGb9a1TBxZ9ti5zEVEr48aDdflgRjhspWFb6WM4PzAfFbGMJYC4+803v8riCRAKw==
@@ -2555,16 +2555,16 @@ natural-compare@^1.4.0:
   resolved "https://registry.npmjs.org/natural-compare/-/natural-compare-1.4.0.tgz"
   integrity sha512-OWND8ei3VtNC9h7V60qff3SVobHr996CTwgxubgyQYEpg290h9J0buyECNNJexkFm5sOajh5G116RYA1c8ZMSw==
 
-next-firebase-auth-edge@^1.7.0-canary.2:
-  version "1.7.0-canary.2"
-  resolved "https://registry.npmjs.org/next-firebase-auth-edge/-/next-firebase-auth-edge-1.7.0-canary.2.tgz"
-  integrity sha512-vLnf8pBA9F8xyXDhB8GkxszpwgNAca8ZGlc4TwerxPcwVXIatyfxfgQouqlHnN80qa5MUIDJe+AiJoUPlFqtrQ==
+next-firebase-auth-edge@^1.11.1:
+  version "1.11.1"
+  resolved "https://registry.npmjs.org/next-firebase-auth-edge/-/next-firebase-auth-edge-1.11.1.tgz"
+  integrity sha512-nj/g0duO/VyDISETZ1ZoMKnkCqX4ybihhPN/jQMQZfQnmS1R89Fa6Pn8RZ8qMltH3u2LBXLROrWGfqejv9JEYQ==
   dependencies:
-    cookie "^0.5.0"
+    cookie "^0.7.0"
     encoding "^0.1.13"
-    jose "^5.2.3"
+    jose "^5.6.3"
 
-"next@^13.5.0 || ^14.0.0", next@14.2.5:
+"next@^14.0.0 || 15.0.0-rc.0 || ^15.0.0", next@14.2.5:
   version "14.2.5"
   resolved "https://registry.npmjs.org/next/-/next-14.2.5.tgz"
   integrity sha512-0f8aRfBVL+mpzfBjYfQuLWh2WyAwtJXCRfkPF4UJ5qd2YwrHczsrSzXU4tRMV0OAxR8ZJZWPFn6uhSC56UTsLA==
